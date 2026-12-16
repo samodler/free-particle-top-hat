@@ -22,10 +22,3 @@ def test_complex_exponential():
         err_expected = math.sqrt(2) * (h**2) / 12
 
         assert 0.9 * err_expected <= err_actual <= 1.1 * err_expected, f"n = {n}, result = {result},actual error = {err_actual},  expected error = {err_expected}, ratio = {err_actual / err_expected}"
-
-
-test_constant()
-test_x_squared()
-test_complex_exponential()
-
-print('all tests passed')
